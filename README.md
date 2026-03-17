@@ -8,14 +8,15 @@
 
 I'm a **Web Developer** with a passion for continuous learning across diverse fields. Currently, I'm focused on building web experiences and exploring new technologies.
 
-### 🚀 What I'm working on
-* **Full Stack App:** Developing a custom web application for a local running club.
-* **Node.js Ecosystem:** I'm highly comfortable working with Node.js and its surrounding tools.
+I'm highly comfortable working with Node.js and its surrounding tools.
 
-### 📁 Featured Projects
+### What I'm working on
+* **Full Stack App:** Developing a custom web application for a local running club.
+
+### Featured Projects
 * **[Vins Voctor](https://vinsvoctor.com):** My first professional project — a clean, responsive brochure website for a wine brand.
 
-### 🛠 Tech Stack & Tools
+### Tech Stack & Tools
 * **Backend:** Node.js, Prisma (ORM), PostgreSQL
 * **Frontend:** React, Tailwind CSS, Shadcn
 * **DevOps:** Docker
@@ -24,5 +25,5 @@ I'm a **Web Developer** with a passion for continuous learning across diverse fi
 ---
 
 ### 📫 Contact me
-* 🌍 **Portfolio:** [victorlore.fr](https://victorlore.fr)
-* 📧 **Email:** [victor.lorep@gmail.com](mailto:victor.lorep@gmail.com)
+* **Portfolio:** [victorlore.fr](https://victorlore.fr)
+* **Email:** [victor.lorep@gmail.com](mailto:victor.lorep@gmail.com)
