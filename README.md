@@ -1,4 +1,6 @@
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=PostgreSQL&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
@@ -14,10 +16,10 @@ I'm a **Web Developer** with a passion for continuous learning across diverse fi
 * **[Vins Voctor](https://vinsvoctor.com):** My first professional project — a clean, responsive brochure website for a wine brand.
 
 ### 🛠 Tech Stack & Tools
-* **Backend:** Node.js
-* **Frontend:** React, Tailwind CSS, Shadcn, postgreSQL
-* **DevOps:** Docker, Containerization
-* **Learning:** Always diving into "a lot of things" to expand my horizon.
+* **Backend:** Node.js, Prisma (ORM), PostgreSQL
+* **Frontend:** React, Tailwind CSS, Shadcn
+* **DevOps:** Docker
+* **Mindset:** Tech enthusiast, always exploring new horizons.
 
 ---
 
